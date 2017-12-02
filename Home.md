@@ -10,3 +10,6 @@ More details are [here](https://github.com/m-labs/sinara/wiki/uTCA_Chassis).
 Initial drawing:
 
 ![](https://user-images.githubusercontent.com/4325054/31855632-2f3694de-b6af-11e7-9c2e-abbb50997c12.png)
+
+Render:
+![Render](https://user-images.githubusercontent.com/4325054/33516408-a32756f6-d772-11e7-8753-f1995c0d94cd.jpg)
