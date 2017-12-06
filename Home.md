@@ -13,3 +13,6 @@ Initial drawing:
 
 Render:
 ![Render](https://user-images.githubusercontent.com/4325054/33516408-a32756f6-d772-11e7-8753-f1995c0d94cd.jpg)
+
+Real photo
+![](https://github.com/m-labs/sinara/blob/master/Drawings/AMC_box_front.jpg)
